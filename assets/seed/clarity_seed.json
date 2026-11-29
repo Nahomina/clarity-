@@ -1,0 +1,1239 @@
+{
+  "lanes": [
+    {
+      "id": "faith",
+      "order": 1,
+      "category": "ground",
+      "category_label": "Ground (Holds everything up)",
+      "title": "Faith",
+      "subtitle": "Eritrean Oriental Orthodox (Tewahedo). I want to know my religion deeper.",
+      "principles": [
+        "Ground holds everything up — not tasks to rush through, but a steady lifelong foundation."
+      ],
+      "items": [
+        {
+          "id": "faith-next-1",
+          "text": "Start simple learning path — history, liturgy, fasting, saints — one small reading at a time",
+          "status": "next",
+          "details": "Focus on bite-sized readings without overwhelming study schedules.",
+          "completed_at": null
+        },
+        {
+          "id": "faith-next-2",
+          "text": "Pick first reading: early history and origins of the Eritrean Orthodox Tewahedo Church",
+          "status": "next",
+          "details": "Foundational history before moving to liturgy.",
+          "completed_at": null
+        },
+        {
+          "id": "faith-done-1",
+          "text": "Committed to deep study of Tewahedo heritage and spiritual roots",
+          "status": "done",
+          "details": "Set explicit intention to anchor life in faith.",
+          "completed_at": "2026-11-20"
+        },
+        {
+          "id": "faith-parked-1",
+          "text": "In-depth theological patristics research",
+          "status": "parked",
+          "details": "Save for later when foundational readings are complete.",
+          "completed_at": null
+        },
+        {
+          "id": "faith-d4ab3a8a",
+          "text": "Bible study",
+          "status": "next",
+          "details": "",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Faith & Spiritual Foundation",
+        "tradition": "Eritrean Oriental Orthodox (Tewahedo)",
+        "aim": "Know the religion deeper through a simple, unhurried learning path.",
+        "learning_pillars": [
+          {
+            "pillar": "History",
+            "desc": "Early origins, monastic heritage, and church timeline in Eritrea."
+          },
+          {
+            "pillar": "Liturgy",
+            "desc": "Structure of the Divine Liturgy (Qeddase), hymns, and liturgical rhythm."
+          },
+          {
+            "pillar": "Fasting",
+            "desc": "The seasonal and weekly fasts (Tsome) and spiritual discipline."
+          },
+          {
+            "pillar": "Saints",
+            "desc": "Lives of the desert fathers, martyrs, and Orthodox saints (Synaxarium)."
+          }
+        ],
+        "first_reading": "Early history and origins of the Eritrean Orthodox Tewahedo Church.",
+        "core_posture": "One small reading at a time. Not a task checklist to race through, but an anchor holding everything else steady."
+      }
+    },
+    {
+      "id": "body",
+      "order": 2,
+      "category": "ground",
+      "category_label": "Ground (Holds everything up)",
+      "title": "Body",
+      "subtitle": "174 cm, 52 kg. Gastritis / acid reflux from H. pylori, caffeine makes it worse (no coffee).",
+      "principles": [
+        "First target: 56 kg (about 0.5 kg/week gain).",
+        "5 small meals a day from cheap Habesha household foods.",
+        "Bodyweight home workouts 3 days a week.",
+        "Rule: Never push through illness.",
+        "Anxiety, receding hairline, white hair at 29 — mostly genetics and stress. The fix is sleep, eat, less stress. No miracle cures."
+      ],
+      "items": [
+        {
+          "id": "body-next-1",
+          "text": "Eat 5 small meals a day from cheap Habesha household foods",
+          "status": "next",
+          "details": "Gentle on stomach, calorie-dense, predictable staple Habesha foods.",
+          "completed_at": null
+        },
+        {
+          "id": "body-next-2",
+          "text": "Bodyweight workout — pushups, squats, core. Stop if fatigued or stomach is uneasy.",
+          "status": "next",
+          "recurring": "workout",
+          "details": "3 days a week (Mon/Wed/Fri). Consistency over intensity.",
+          "completed_at": null
+        },
+        {
+          "id": "body-next-3",
+          "text": "Strict zero-caffeine / no-coffee protocol to protect stomach lining",
+          "status": "next",
+          "details": "Caffeine directly aggravates gastritis from H. pylori.",
+          "completed_at": null
+        },
+        {
+          "id": "body-next-4",
+          "text": "Weigh in this morning (52.0 kg → 56 kg target)",
+          "status": "next",
+          "recurring": "weigh_in",
+          "details": "Weekly on Monday morning after waking up (~0.5 kg/week gain).",
+          "completed_at": null
+        },
+        {
+          "id": "body-next-5",
+          "text": "Prioritize 8 hours sleep and stress reduction for hair & nervous system",
+          "status": "next",
+          "details": "Cortisol management is the real fix for hair and anxiety.",
+          "completed_at": null
+        },
+        {
+          "id": "body-done-1",
+          "text": "Diagnosed gastritis / acid reflux cause (H. pylori) & stopped coffee",
+          "status": "done",
+          "details": "Eliminated caffeine trigger completely.",
+          "completed_at": "2026-10-22"
+        },
+        {
+          "id": "body-done-2",
+          "text": "Established starting baseline measurements: 174 cm, 52 kg",
+          "status": "done",
+          "details": "Target established at 56 kg.",
+          "completed_at": "2026-11-18"
+        },
+        {
+          "id": "body-parked-1",
+          "text": "Gym membership and heavy lifting equipment",
+          "status": "parked",
+          "details": "Home bodyweight is safer and more consistent during gastritis recovery.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Body & Health Protocol",
+        "baseline": {
+          "height": "174 cm",
+          "current_weight": "52.0 kg",
+          "target_weight": "56.0 kg",
+          "rate": "~0.5 kg / week"
+        },
+        "condition": "Gastritis / acid reflux caused by H. pylori.",
+        "caffeine_rule": "Strictly zero coffee / zero caffeine. Caffeine directly aggravates the stomach lining.",
+        "diet": "5 small meals a day from cheap Habesha household foods. Gentle on the stomach, calorie-dense, predictable staple foods.",
+        "workouts": "Bodyweight home workouts 3 days a week (Mon/Wed/Fri): pushups, squats, core at home. Consistency over intensity. Stop if fatigued or stomach is uneasy.",
+        "weighing": "Weigh once weekly in the morning after waking up.",
+        "stress_and_sleep": "Sleep 8 hours and reduce stress for hair and nervous system. Receding hairline and white hair at 29 are mostly genetics and stress; the fix is sleep, eat, less stress. Cortisol management is the real fix for hair and anxiety. No miracle cures.",
+        "golden_rule": "Never push through illness."
+      }
+    },
+    {
+      "id": "focus",
+      "order": 3,
+      "category": "chain",
+      "category_label": "The Chain (Each unlocks the next)",
+      "title": "Focus",
+      "subtitle": "The blocker. Not getting to action, distraction by new ideas mid-work, overthinking.",
+      "principles": [
+        "Rule: One tangible thing at a time, no stacks, especially late at night.",
+        "Finish tasks before midnight."
+      ],
+      "items": [
+        {
+          "id": "focus-next-1",
+          "text": "Pick one tangible thing today and finish it before touching anything else",
+          "status": "next",
+          "details": "No multitasking. No opening parallel projects until the single chosen task is done.",
+          "completed_at": null
+        },
+        {
+          "id": "focus-next-2",
+          "text": "Enforce strict midnight cutoff: shut down all work and screens before 12:00 AM",
+          "status": "next",
+          "details": "Working late causes sleep deprivation, triggers reflux and restarts anxiety cycle.",
+          "completed_at": null
+        },
+        {
+          "id": "focus-next-3",
+          "text": "Dump new mid-work idea distractions straight into Parked list without switching context",
+          "status": "next",
+          "details": "Protect active flow. Ideas are safe in Parked; do not pursue them immediately.",
+          "completed_at": null
+        },
+        {
+          "id": "focus-done-1",
+          "text": "Identified overthinking and late-night stacking as root friction blockers",
+          "status": "done",
+          "details": "Created clarity rules around single-task execution.",
+          "completed_at": "2026-11-21"
+        },
+        {
+          "id": "focus-parked-1",
+          "text": "Complex multi-app productivity tracking and automation tools",
+          "status": "parked",
+          "details": "Stick to this simple clarity board. Avoid tool rabbit holes.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Focus Rules & Anti-Blocker System",
+        "the_blockers": [
+          "Not getting to action.",
+          "Distraction by new ideas mid-work.",
+          "Overthinking."
+        ],
+        "the_rules": [
+          "One tangible thing at a time, no stacks, especially late at night.",
+          "Finish tasks before midnight.",
+          "Capture distractions immediately into the Parked list without switching tasks."
+        ],
+        "philosophy": "Action dissolves overthinking. Stacking tasks creates anxiety, late-night exhaustion triggers gastritis flare-ups, and tool-shopping delays execution. Do one thing, finish before 12:00 AM, sleep."
+      }
+    },
+    {
+      "id": "skill",
+      "order": 4,
+      "category": "chain",
+      "category_label": "The Chain (Each unlocks the next)",
+      "title": "Skill",
+      "subtitle": "A hard skill I can do without assistance. Learning Flutter/Dart to read and debug what the AI writes (I build by prompting AI now, I cannot code alone).",
+      "principles": [
+        "Deep Study: Chapter 0, Lesson 1 done ('What is code — a program is instructions'), 10 XP, Gasha tier.",
+        "Rule: A missed day resets the streak to 0, no guilt, just restart.",
+        "70% gate: No $150 AWS exam payment until a free timed practice exam scores 70%+.",
+        "Canada path: Flutter + AWS back end + one AI feature."
+      ],
+      "items": [
+        {
+          "id": "skill-next-1",
+          "text": "Answer all 3 practice questions for Lesson 1 (earns +10 XP)",
+          "status": "done",
+          "details": "Currently open from Chapter 0 Lesson 1. Solidifies core concepts.",
+          "completed_at": "2026-11-25"
+        },
+        {
+          "id": "skill-next-2",
+          "text": "Start Deep Study Lesson 2 (files and folders)",
+          "status": "next",
+          "details": "Next step in Chapter 0 curriculum.",
+          "completed_at": null
+        },
+        {
+          "id": "skill-next-3",
+          "text": "Daily Dart & Flutter study session to keep streak alive",
+          "status": "next",
+          "details": "Even 20 minutes counts. If a day is missed, reset streak to 0 without guilt and restart.",
+          "completed_at": null
+        },
+        {
+          "id": "skill-next-4",
+          "text": "Take free timed AWS practice exam (pass 70% gate before paying $150 fee)",
+          "status": "next",
+          "details": "Hard rule: Do not spend the $150 until practice test hits 70%+.",
+          "completed_at": null
+        },
+        {
+          "id": "skill-done-1",
+          "text": "Chapter 0, Lesson 1: 'What is code — a program is instructions' (+10 XP, Gasha tier)",
+          "status": "done",
+          "details": "First milestone unlocked.",
+          "completed_at": "2026-11-22"
+        },
+        {
+          "id": "skill-parked-1",
+          "text": "Tigrinya computer basics course",
+          "status": "parked",
+          "details": "Parked to keep singular focus on Flutter/Dart mastery.",
+          "completed_at": null
+        },
+        {
+          "id": "skill-parked-2",
+          "text": "iOS native development route",
+          "status": "parked",
+          "details": "Parked — Android/Flutter cross-platform comes first.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Canada-Ready Developer Path: Flutter + AWS + 1 AI Feature",
+        "curriculum_overview": "11 chapters, 51 lessons. Pace: 1 lesson a day ≈ 8–9 weeks of lessons, then cert prep; whole path ≈ 6 months to cert-ready.",
+        "the_gap": "Reading, debugging, and writing Dart/Flutter code myself — I build by prompting AI now and cannot code alone without it; Canadian interviews test code without AI.",
+        "the_70_percent_gate": "No $150 AWS exam payment until a free timed practice exam scores 70%+.",
+        "cert_target": "AWS Developer – Associate (DVA-C03), $150, 65 questions, 130 minutes, pass mark 720/1000.",
+        "thirty_day_test": "Inside Chapter 8: days 1–7 pick the app and the feature and learn the AWS pieces it needs; days 8–21 build it and ship a Play update by day 21; days 22–30 do 5 user interviews, 10 Canadian job/freelance applications, 3 business pitches; proceed only if at least 2 of 3 pass (shipped / enjoyed the back-end work / a demand signal came back).",
+        "word_bank": [
+          {
+            "term": "Widget",
+            "meaning": "One building block of a Flutter screen, like one brick in a wall."
+          },
+          {
+            "term": "State",
+            "meaning": "The data a screen remembers right now, like the current score."
+          },
+          {
+            "term": "Lambda",
+            "meaning": "A small piece of code that runs on AWS only when called, you pay only for the seconds it runs."
+          },
+          {
+            "term": "API",
+            "meaning": "A waiter between your app and a server: the app asks, the API brings the answer."
+          }
+        ],
+        "end_of_tunnel": [
+          "Open any file in Ge'ez Wordle or DailyWit, read it, and explain what every part does.",
+          "Find a bug from an error message and fix it without asking the AI.",
+          "Build a back end on AWS and connect an app to it.",
+          "Ship one AI feature in a live app and know what it costs per user.",
+          "Pass the AWS Developer – Associate exam.",
+          "Talk like a developer in an interview.",
+          "Freelance or apply for junior/mid Flutter jobs in Canada with 3 live apps + 1 cloud-backed feature."
+        ]
+      }
+    },
+    {
+      "id": "money",
+      "order": 5,
+      "category": "chain",
+      "category_label": "The Chain (Each unlocks the next)",
+      "title": "Money",
+      "subtitle": "The heaviest. Bring in $5,000 before January 2027 (behind — restart small, 2 proposals a week).",
+      "principles": [
+        "Target: $5,000 before January 2027. Restart small with 2 proposals per week.",
+        "Proposal 1 of 2 SENT: Poliwag Amharic transcription, $18/hr, Appen (calibration task still awaited, don't chase).",
+        "DailyWit $5,000 bet by mid-March 2027 (sold outright or paid unlock on my friend Hamudi's US Play account).",
+        "$150 taxi payment waits on Tsehaye's Business Profile decision (around Nov 25).",
+        "Kepler: First 25,000 ETB received Nov 13; second 25,000 needs 300 total downloads (41 now) + revenue over $50 (AdMob $0.09 so far) + receipts.",
+        "16 USDT kept untouched for habeshagame.com renewal (March 2027)."
+      ],
+      "items": [
+        {
+          "id": "money-next-1",
+          "text": "Submit Proposal 2 of 2 for this week (keep 2 proposals/week cadence)",
+          "status": "next",
+          "details": "Proposal 1 already sent to Appen; find and send proposal 2.",
+          "completed_at": null
+        },
+        {
+          "id": "money-next-2",
+          "text": "Await Poliwag Amharic calibration task ($18/hr, Appen) — do not chase",
+          "status": "next",
+          "details": "Proposal sent. Let the system reply naturally; don't waste energy chasing.",
+          "completed_at": null
+        },
+        {
+          "id": "money-next-3",
+          "text": "Follow up on Tsehaye's Business Profile decision for $150 taxi payment (around Nov 25)",
+          "status": "next",
+          "details": "Pending decision expected around Nov 25.",
+          "completed_at": null
+        },
+        {
+          "id": "money-next-4",
+          "text": "Kepler Milestone 2: Drive total downloads from 41 to 300 target",
+          "status": "next",
+          "details": "Needs 300 total downloads to unlock the second 25,000 ETB payout.",
+          "completed_at": null
+        },
+        {
+          "id": "money-next-5",
+          "text": "Kepler Milestone 2: Grow AdMob revenue towards $50 (currently $0.09) & assemble receipts",
+          "status": "next",
+          "details": "Revenue over $50 + valid receipts required for release.",
+          "completed_at": null
+        },
+        {
+          "id": "money-next-6",
+          "text": "Prepare DailyWit $5,000 bet by mid-March 2027 (Hamudi US Play account)",
+          "status": "next",
+          "details": "Explore outright sale or paid unlock model via US Play Store.",
+          "completed_at": null
+        },
+        {
+          "id": "money-done-1",
+          "text": "Kepler Milestone 1: First 25,000 ETB received (Nov 13, 2026)",
+          "status": "done",
+          "details": "Successfully disbursed.",
+          "completed_at": "2026-11-13"
+        },
+        {
+          "id": "money-done-2",
+          "text": "Proposal 1 of 2 SENT: Poliwag Amharic transcription, $18/hr, Appen",
+          "status": "done",
+          "details": "Awaiting calibration task.",
+          "completed_at": "2026-11-21"
+        },
+        {
+          "id": "money-done-3",
+          "text": "16 USDT locked untouched for habeshagame.com renewal (due March 2027)",
+          "status": "done",
+          "details": "Secured and reserved in crypto wallet.",
+          "completed_at": "2026-11-19"
+        },
+        {
+          "id": "money-parked-1",
+          "text": "Sota bot handover",
+          "status": "parked",
+          "details": "Parked until current revenue priorities settle.",
+          "completed_at": null
+        },
+        {
+          "id": "money-parked-2",
+          "text": "Firebase-AdMob direct account link",
+          "status": "parked",
+          "details": "Parked to avoid time sinks without immediate payoff.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Money Goals & Streams",
+        "primary_target": "$5,000 before January 2027 (behind — restart small, 2 proposals a week).",
+        "streams": [
+          {
+            "stream": "Upwork / Freelance",
+            "details": "Profile: 'Flutter Developer | Firebase, Play Store Deployment & Mobile Games'. Rate: $18/hr, free path only. Proposal 1 of 2 sent (Poliwag Amharic transcription, Appen, calibration task awaited, don't chase)."
+          },
+          {
+            "stream": "Kepler Project",
+            "details": "First 25,000 ETB received Nov 13, 2026. Second 25,000 ETB needs 300 total downloads (41 now) + revenue over $50 (AdMob $0.09 so far) + receipts."
+          },
+          {
+            "stream": "DailyWit Play Store Bet",
+            "details": "$5,000 bet by mid-March 2027 (sold outright or paid unlock on US Play account)."
+          },
+          {
+            "stream": "Taxi App Development",
+            "details": "$150 taxi payment waits on Business Profile decision (~Nov 25)."
+          },
+          {
+            "stream": "AdMob Ads",
+            "details": "€70 payout threshold, wired to Bank of Abyssinia."
+          },
+          {
+            "stream": "Crypto Reserve",
+            "details": "16 USDT kept untouched for habeshagame.com domain renewal (March 2027)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "one_global_app",
+      "order": 6,
+      "category": "horizon",
+      "category_label": "Horizons (Low heat, not weights)",
+      "title": "One Global App",
+      "subtitle": "One global app, 100k downloads. Three apps live: Mayim & Misla, DailyWit, Ge'ez Wordle.",
+      "principles": [
+        "Low heat, not weights.",
+        "Three apps live: Mayim & Misla (Oct 23), DailyWit (Nov 9), Ge'ez Wordle (Nov 11).",
+        "Scores-app idea (English FotMob clone) PARKED Nov 23 — no money future, both English and Tigrinya versions closed."
+      ],
+      "items": [
+        {
+          "id": "app-next-1",
+          "text": "Monitor organic download trajectory for Mayim & Misla, DailyWit, and Ge'ez Wordle",
+          "status": "next",
+          "details": "Weekly check on store performance and user retention.",
+          "completed_at": null
+        },
+        {
+          "id": "app-next-2",
+          "text": "Draft simple ASO keywords update for Ge'ez Wordle and DailyWit",
+          "status": "next",
+          "details": "Low-effort store metadata updates to improve search discoverability.",
+          "completed_at": null
+        },
+        {
+          "id": "app-done-1",
+          "text": "Launched Mayim & Misla app (Live Oct 23, 2026)",
+          "status": "done",
+          "details": "Published to Play Store.",
+          "completed_at": "2026-10-23"
+        },
+        {
+          "id": "app-done-2",
+          "text": "Launched DailyWit app (Live Nov 9, 2026)",
+          "status": "done",
+          "details": "Published to Play Store.",
+          "completed_at": "2026-11-09"
+        },
+        {
+          "id": "app-done-3",
+          "text": "Launched Ge'ez Wordle app (Live Nov 11, 2026)",
+          "status": "done",
+          "details": "Published to Play Store.",
+          "completed_at": "2026-11-11"
+        },
+        {
+          "id": "app-parked-1",
+          "text": "Scores-app idea (English FotMob clone) — closed both English & Tigrinya versions (Nov 23)",
+          "status": "parked",
+          "details": "No money future; definitively closed and parked to eliminate distraction.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Mobile App Portfolio & Horizon",
+        "horizon_goal": "One global app reaching 100k downloads.",
+        "live_apps": [
+          {
+            "name": "Mayim & Misla",
+            "launched": "Oct 23, 2026",
+            "platform": "Google Play"
+          },
+          {
+            "name": "DailyWit",
+            "launched": "Nov 9, 2026",
+            "platform": "Google Play"
+          },
+          {
+            "name": "Ge'ez Wordle",
+            "launched": "Nov 11, 2026",
+            "platform": "Google Play"
+          }
+        ],
+        "permanently_closed": "Scores-app idea (English FotMob clone) permanently closed and parked Nov 23, 2026 — no money future, both English and Tigrinya versions ended.",
+        "rule": "Low heat, not weights. Do not get emotionally entangled in daily micro-metrics here; focus on The Chain."
+      }
+    },
+    {
+      "id": "canada_prep",
+      "order": 7,
+      "category": "horizon",
+      "category_label": "Horizons (Low heat, not weights)",
+      "title": "Canada Prep",
+      "subtitle": "Market, jobs, investments, business, finance, skills, school.",
+      "principles": [
+        "Arrives as a permanent resident under Group of Five sponsorship (wife Semhar is principal applicant, about 2.5 years in, medical done Aug-Sep 2026, awaiting decision).",
+        "Can work day one on arrival.",
+        "Preparation areas: market, jobs, investments, business, finance, skills, school."
+      ],
+      "items": [
+        {
+          "id": "canada-next-1",
+          "text": "Research tech job demand in Canada for Flutter + AWS developer roles",
+          "status": "next",
+          "details": "Look at Canadian tech hubs and remote contractor expectations.",
+          "completed_at": null
+        },
+        {
+          "id": "canada-next-2",
+          "text": "Outline personal finance checklist: Canadian credit scores, newcomer banking, and tax basics",
+          "status": "next",
+          "details": "Understand how banking and credit building works from day one.",
+          "completed_at": null
+        },
+        {
+          "id": "canada-next-3",
+          "text": "Track Group of Five application progress with Semhar",
+          "status": "next",
+          "details": "Medical complete (Aug-Sep 2026), awaiting official landing decision.",
+          "completed_at": null
+        },
+        {
+          "id": "canada-done-1",
+          "text": "Group of Five permanent resident sponsorship active (~2.5 years in)",
+          "status": "done",
+          "details": "Wife Semhar is principal applicant.",
+          "completed_at": "2024-05-15"
+        },
+        {
+          "id": "canada-done-2",
+          "text": "Medical examinations completed (Aug-Sep 2026)",
+          "status": "done",
+          "details": "Major milestone cleared; awaiting final decision.",
+          "completed_at": "2026-09-15"
+        },
+        {
+          "id": "canada-parked-1",
+          "text": "Direct Canadian job applications before landing confirmation",
+          "status": "parked",
+          "details": "Premature until landing paperwork and visa stamp are issued.",
+          "completed_at": null
+        }
+      ],
+      "material": {
+        "title": "Canada Settlement & Career Blueprint",
+        "status": "Group of Five permanent resident sponsorship (~2.5 years in). Wife Semhar is principal applicant. Medical exams completed Aug–Sep 2026; awaiting final decision. Can work legally from day one of arrival.",
+        "prep_pillars": "Market, jobs, investments, business, finance, skills, school.",
+        "canadian_pay_picture": [
+          {
+            "role": "Junior Mobile Developer",
+            "range": "C$60,000 – C$80,000 / year"
+          },
+          {
+            "role": "Mid-level Mobile Developer",
+            "range": "C$85,000 – C$120,000 / year"
+          },
+          {
+            "role": "Canadian Mobile Dev Average",
+            "range": "~C$105,000 / year"
+          },
+          {
+            "role": "Canadian Flutter Average",
+            "range": "~C$72,000 / year"
+          },
+          {
+            "role": "Freelance Flutter Contractor",
+            "range": "CAD 30 – 60 / hour"
+          }
+        ],
+        "strategic_path": "Enter the market with 3 live Play Store apps + 1 AWS cloud-backed production feature. Interview without AI assistance."
+      }
+    }
+  ],
+  "one_thing": {
+    "item_id": "skill-next-2",
+    "lane_id": "skill",
+    "lane_title": "Skill",
+    "category": "chain",
+    "text": "Start Deep Study Lesson 2 (files and folders)",
+    "set_at": "2026-11-25",
+    "completed": false,
+    "note": "One tangible thing at a time. No stacks. Finish before midnight."
+  },
+  "progress": {
+    "kepler_downloads": {
+      "current": 41,
+      "target": 300,
+      "unit": "downloads",
+      "label": "Kepler Downloads (Milestone 2)",
+      "note": "Target to unlock second 25,000 ETB payout"
+    },
+    "admob_revenue": {
+      "current": 0.09,
+      "target": 50.0,
+      "unit": "$",
+      "label": "AdMob Revenue",
+      "note": "Need over $50 + receipts for Kepler release"
+    },
+    "weight": {
+      "current": 52.0,
+      "target": 56.0,
+      "unit": "kg",
+      "label": "Body Weight",
+      "note": "First target 56 kg (~0.5 kg/week) from 5 small meals"
+    },
+    "study_xp": {
+      "current": 20,
+      "target": 400,
+      "unit": "XP",
+      "tier": "Gasha",
+      "next_tier": "Maekelay",
+      "label": "Dart/Flutter Study XP",
+      "note": "Chapter 0 Lesson 1 complete (10 XP). Lesson 1 practice earns +10 XP. Maekelay tier at 400 XP."
+    },
+    "streak": {
+      "current": 1,
+      "unit": "days",
+      "label": "Study Streak",
+      "note": "Missed day resets streak to 0, no guilt, just restart."
+    },
+    "money_goal": {
+      "current": 0,
+      "target": 5000,
+      "unit": "$",
+      "deadline": "January 2027",
+      "label": "Overall Goal: $5,000 by Jan 2027",
+      "note": "Proposal 1/2 sent ($18/hr), Kepler 25k ETB rec'd, DailyWit $5k bet mid-March 2027"
+    }
+  },
+  "checkins": [
+    {
+      "id": "checkin-4cf0eb",
+      "date": "2026-11-25",
+      "what_i_did": "i updated my app geez wordle",
+      "how_i_feel": "progressive",
+      "created_at": "2026-11-25 10:41"
+    }
+  ],
+  "habits": {
+    "history": {}
+  },
+  "settings": {
+    "daily_one_thing": {
+      "enabled": true,
+      "time": "09:00"
+    },
+    "weekly_weigh_in": {
+      "enabled": true,
+      "day": "Monday",
+      "time": "08:00"
+    },
+    "workout_days": {
+      "enabled": true,
+      "days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "time": "17:00"
+    },
+    "study_reminder": {
+      "enabled": true,
+      "time": "20:00"
+    }
+  },
+  "weekly_reviews": [],
+  "curriculum": {
+    "curriculum_meta": {
+      "title": "Canada-Ready Developer Curriculum",
+      "subtitle": "Flutter + AWS Back End + One AI Feature",
+      "total_chapters": 11,
+      "total_lessons": 51,
+      "pace": "1 lesson a day ≈ 8–9 weeks of lessons, then cert prep; whole path ≈ 6 months to cert-ready."
+    },
+    "chapters": [
+      {
+        "number": 0,
+        "title": "Foundations",
+        "lesson_count": 3,
+        "lessons": [
+          {
+            "number": 1,
+            "title": "What is code — a program is instructions",
+            "status": "taught",
+            "completed": true,
+            "goal": "Explain what a program is in your own words, and say why a computer needs exact instructions.",
+            "ladder": "Making injera — mix flour and water, let it sit, heat the mitad, pour, cover, wait, take it off. Skip a step or do them in the wrong order and it fails. A program is the same idea for a computer: a list of steps, written down, in order. The written form is code. One single step is an instruction. So: a program is a list of written instructions that a computer follows, one after another.",
+            "why_programs_exist": "Long ago changing what a machine did meant rewiring it by hand; programs fixed that — the machine stays the same, you change the instructions and the same machine does a new job. Same phone runs Ge'ez Wordle in the morning and DailyWit at night — same phone, different instructions.",
+            "trace": {
+              "language": "Dart",
+              "code": "void main() {\n  print('ሰላም');\n}",
+              "explanation": "main means 'start here', print('ሰላም') is one instruction meaning show the text ሰላም on the screen, the computer reads top to bottom, follows each instruction, then stops. When a computer follows the instructions, the program is running."
+            },
+            "four_things": [
+              {
+                "name": "Do",
+                "desc": "Carry out one action — show text, play a sound"
+              },
+              {
+                "name": "Remember",
+                "desc": "Keep something for later — remember the score is 7"
+              },
+              {
+                "name": "Decide",
+                "desc": "Choose between two paths — if the answer is right, add a point"
+              },
+              {
+                "name": "Repeat",
+                "desc": "Do the same thing again — show the next question, 10 times"
+              }
+            ],
+            "four_things_note": "Each gets its own lesson in Chapter 1.",
+            "the_trap": "A human reading a recipe can guess ('add salt' with no amount — a cook guesses a pinch). A computer cannot guess. An unclear, wrong, or missing instruction makes it do the wrong thing or stop. That wrong thing is a bug. Finding and fixing the instruction is debugging — the skill that turns a prompter into a developer.",
+            "new_words": [
+              {
+                "word": "Program",
+                "definition": "A list of instructions a computer follows."
+              },
+              {
+                "word": "Code",
+                "definition": "The written form of those instructions."
+              },
+              {
+                "word": "Instruction",
+                "definition": "One single step."
+              },
+              {
+                "word": "Run",
+                "definition": "A computer following the instructions."
+              }
+            ],
+            "practice_questions": [
+              {
+                "num": 1,
+                "question": "Explain in your own words, in 3 sentences — what is a program?"
+              },
+              {
+                "num": 2,
+                "question": "Predict: a recipe says 'add salt' with no amount. A cook guesses. What does a computer do when an instruction is unclear, and why?"
+              },
+              {
+                "num": 3,
+                "question": "Diagnose: Antigravity once wrote code that did not work. In 'instructions' language, what does that mean — in one sentence?"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Lesson 2",
+            "status": "next",
+            "completed": false
+          },
+          {
+            "number": 3,
+            "title": "Lesson 3",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "Dart: Reading Code",
+        "lesson_count": 6,
+        "lessons": [
+          {
+            "number": 4,
+            "title": "Lesson 4",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 5,
+            "title": "Lesson 5",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 6,
+            "title": "Lesson 6",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 7,
+            "title": "Lesson 7",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 8,
+            "title": "Lesson 8",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 9,
+            "title": "Lesson 9",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Dart: Writing & Debugging",
+        "lesson_count": 5,
+        "lessons": [
+          {
+            "number": 10,
+            "title": "Lesson 10",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 11,
+            "title": "Lesson 11",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 12,
+            "title": "Lesson 12",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 13,
+            "title": "Lesson 13",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 14,
+            "title": "Lesson 14",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Flutter: Screens & Widgets",
+        "lesson_count": 5,
+        "lessons": [
+          {
+            "number": 15,
+            "title": "Lesson 15",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 16,
+            "title": "Lesson 16",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 17,
+            "title": "Lesson 17",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 18,
+            "title": "Lesson 18",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 19,
+            "title": "Lesson 19",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Flutter: Real Apps",
+        "lesson_count": 5,
+        "lessons": [
+          {
+            "number": 20,
+            "title": "Lesson 20",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 21,
+            "title": "Lesson 21",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 22,
+            "title": "Lesson 22",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 23,
+            "title": "Lesson 23",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 24,
+            "title": "Lesson 24",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Git & Working Like a Developer",
+        "lesson_count": 4,
+        "lessons": [
+          {
+            "number": 25,
+            "title": "Lesson 25",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 26,
+            "title": "Lesson 26",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 27,
+            "title": "Lesson 27",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 28,
+            "title": "Lesson 28",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Python for AWS",
+        "lesson_count": 5,
+        "lessons": [
+          {
+            "number": 29,
+            "title": "Lesson 29",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 30,
+            "title": "Lesson 30",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 31,
+            "title": "Lesson 31",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 32,
+            "title": "Lesson 32",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 33,
+            "title": "Lesson 33",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "AWS Core Services",
+        "lesson_count": 6,
+        "lessons": [
+          {
+            "number": 34,
+            "title": "Lesson 34",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 35,
+            "title": "Lesson 35",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 36,
+            "title": "Lesson 36",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 37,
+            "title": "Lesson 37",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 38,
+            "title": "Lesson 38",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 39,
+            "title": "Lesson 39",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "AWS Developer Associate DVA-C03",
+        "lesson_count": 5,
+        "lessons": [
+          {
+            "number": 40,
+            "title": "Lesson 40",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 41,
+            "title": "Lesson 41",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 42,
+            "title": "Lesson 42",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 43,
+            "title": "Lesson 43",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 44,
+            "title": "Lesson 44",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "One AI Feature",
+        "lesson_count": 4,
+        "lessons": [
+          {
+            "number": 45,
+            "title": "Lesson 45",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 46,
+            "title": "Lesson 46",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 47,
+            "title": "Lesson 47",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 48,
+            "title": "Lesson 48",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Capstone",
+        "lesson_count": 3,
+        "lessons": [
+          {
+            "number": 49,
+            "title": "Lesson 49",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 50,
+            "title": "Lesson 50",
+            "status": "locked",
+            "completed": false
+          },
+          {
+            "number": 51,
+            "title": "Lesson 51",
+            "status": "locked",
+            "completed": false
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "xp": [
+        "Read a lesson: +10 XP",
+        "Finish its practice (all 3 items): +10 XP",
+        "7-day streak: +20 XP bonus"
+      ],
+      "streak": "1 lesson or practice per day keeps it alive; a missed day resets it to 0, no guilt, just restart.",
+      "tiers": [
+        {
+          "name": "Gasha",
+          "min_xp": 0
+        },
+        {
+          "name": "Maekelay",
+          "min_xp": 400
+        },
+        {
+          "name": "Kebid",
+          "min_xp": 1000
+        },
+        {
+          "name": "Shimagile",
+          "min_xp": 2500
+        }
+      ],
+      "gate_70_percent": "No $150 AWS exam payment until a free timed practice exam scores 70%+.",
+      "cert_target": "AWS Developer – Associate (DVA-C03), $150, 65 questions, 130 minutes, pass mark 720/1000.",
+      "gap_closed": "Reading, debugging, and writing Dart/Flutter code myself — I build by prompting AI now and cannot code alone without it; Canadian interviews test code without AI.",
+      "thirty_day_test": "Inside Chapter 8: days 1–7 pick the app and the feature and learn the AWS pieces it needs; days 8–21 build it and ship a Play update by day 21; days 22–30 do 5 user interviews, 10 Canadian job/freelance applications, 3 business pitches; proceed only if at least 2 of 3 pass (shipped / enjoyed the back-end work / a demand signal came back).",
+      "word_bank": [
+        {
+          "term": "Widget",
+          "meaning": "One building block of a Flutter screen, like one brick in a wall."
+        },
+        {
+          "term": "State",
+          "meaning": "The data a screen remembers right now, like the current score."
+        },
+        {
+          "term": "Lambda",
+          "meaning": "A small piece of code that runs on AWS only when called, you pay only for the seconds it runs."
+        },
+        {
+          "term": "API",
+          "meaning": "A waiter between your app and a server: the app asks, the API brings the answer."
+        }
+      ],
+      "end_of_tunnel": [
+        "Open any file in Ge'ez Wordle or DailyWit, read it, and explain what every part does.",
+        "Find a bug from an error message and fix it without asking the AI.",
+        "Build a back end on AWS and connect an app to it.",
+        "Ship one AI feature in a live app and know what it costs per user.",
+        "Pass the AWS Developer – Associate exam.",
+        "Talk like a developer in an interview.",
+        "Freelance or apply for junior/mid Flutter jobs in Canada with 3 live apps + 1 cloud-backed feature."
+      ]
+    },
+    "user_answers": {
+      "lesson_1": {
+        "q1": "program is group instruction that order the computer or make it work",
+        "q2": "bug or error, computer do not execute unclear instruction",
+        "q3": "it means it a bug it has to be fixed"
+      }
+    },
+    "lesson_1_rewarded": true
+  },
+  "suggestion_history": {
+    "skips": {},
+    "completed_suggestions": [],
+    "last_completed_lane": "skill",
+    "last_completed_at": "2026-11-25"
+  }
+}
